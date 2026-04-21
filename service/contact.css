@@ -1,0 +1,152 @@
+/* --- Page Contact --- */
+header{
+    background: #333; 
+    color: white; 
+    padding-bottom: 50% 0;
+
+    
+}
+
+.p-h1{
+    font-size: 1.5em;
+}
+.container{
+    padding: -15px;
+}
+.golo{
+    display: flex;
+    justify-content: left;
+    font-weight: bold;
+    font-size: 1.5rem;
+    padding-left: 30px;
+    padding-top: 50px;
+}
+span{
+    color: #007bff;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+a:hover{
+    color: #007bff;
+}
+nav ul{
+    
+    display: flex;
+    justify-content: end;
+    margin-bottom: 15px;
+    text-decoration: none;
+    gap: 15px;
+    font-size: 1.2em;
+    padding-right: 20px;
+    margin-bottom: 50px;
+    padding-bottom: 40px;
+    list-style: none;
+}
+.contact-page {
+    padding-top: 50px;
+}
+
+.contact-intro {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-intro h1 {
+    font-size: 2.2rem;
+    color: #333;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+/* Formulaire */
+.contact-form-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    border: 1px solid #eee;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0,123,255,0.2);
+}
+
+/* Blocs d'infos */
+.contact-info {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.info-block {
+    margin-bottom: 30px;
+}
+
+.info-block h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.info-block p, .info-block a {
+    color: #666;
+    text-decoration: none;
+    line-height: 1.6;
+}
+
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.hours-table td {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+footer{
+    background: #333; 
+    color: white; 
+    text-align: center; 
+    padding: 30px 0; 
+    margin-top: 50px; 
+}
+/* Mobile */
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}

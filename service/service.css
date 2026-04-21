@@ -1,0 +1,271 @@
+/* --- Styles de base et Header (déjà existants dans votre fichier) --- */
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+.container {
+     width: 85%; 
+     max-width: 1200px;
+     margin: auto;
+     padding: 20px 0;
+ }
+header {
+    background: #333;
+    color: white;
+    padding: 10px 0; 
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+ }
+header .container { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+.logo { 
+    font-size: 1.5rem; 
+    font-weight: bold; 
+}
+.logo span { 
+    color: #007bff; 
+}
+nav ul { 
+    list-style: none; 
+    display: flex; 
+    gap: 20px; 
+    align-items: center; 
+}
+nav a { 
+    text-decoration: none; 
+    color: white; 
+    font-weight: 500; 
+}
+nav a:hover, nav a.active { 
+    color: #007bff; 
+}
+.btn-urgence { 
+    background: #dc3545; 
+    color: white; 
+    padding: 10px 15px; 
+    border-radius: 5px; 
+    font-weight: bold; 
+}
+footer { 
+    background: #333; 
+    color: white; 
+    text-align: center; 
+    padding: 30px 0; 
+    margin-top: 50px; 
+}
+
+/* --- Styles spécifiques à la page Services --- */
+
+/* Titre de la page */
+.page-title { 
+    background: #f8f9fa; 
+    padding: 60px 0; 
+    text-align: center; 
+    border-bottom: 1px solid #eee; 
+}
+.page-title h1 { 
+    font-size: 2.5rem; 
+    color: #333; 
+    margin-bottom: 10px; 
+}
+.page-title p { 
+    font-size: 1.1rem; 
+    color: #666; 
+    max-width: 700px; 
+    margin: auto; 
+}
+
+/* Grille de services (Particuliers) */
+#particuliers h2, #pros h2 { 
+    text-align: center; 
+    margin-top: 40px; 
+    margin-bottom: 10px; 
+    font-size: 2rem; 
+}
+.section-intro { 
+    text-align: center; 
+    color: #666; 
+    margin-bottom: 40px; 
+}
+
+.services-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px; 
+    margin-bottom: 60px; 
+}
+
+/* Carte de Service */
+.service-card { 
+    background: white; 
+    border: 1px solid #eaeaea; 
+    border-radius: 10px; 
+    padding: 30px; 
+    text-align: center; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+     display: flex; 
+     flex-direction: column; 
+    }
+.service-card:hover { 
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05); 
+}
+
+/* Mise en valeur du forfait phare */
+.service-card.featured { 
+    border: 2px solid #007bff; 
+    box-shadow: 0 5px 15px rgba(0,123,255,0.1); 
+    position: relative; 
+}
+.service-card.featured::before { 
+    content: "Recommandé"; 
+    position: absolute; 
+    top: -12px; 
+    left: 50%; 
+    transform: translateX(-50%); 
+    background: #007bff; 
+    color: white;
+    padding: 3px 15px; 
+    border-radius: 20px; 
+    font-size: 0.8rem; 
+    font-weight: bold; 
+}
+
+.service-card .icon { 
+    font-size: 3rem; 
+    margin-bottom: 15px; 
+}
+.service-card h3 { 
+    font-size: 1.4rem; 
+    color: #333; 
+    margin-bottom: 10px; 
+}
+.service-card .price { 
+    font-size: 2rem; 
+    font-weight: bold; 
+    color: #007bff; 
+    margin-bottom: 5px; 
+}
+.service-card .price span { 
+    font-size: 0.9rem; 
+    color: #888; 
+    font-weight: normal; 
+    display: block; 
+}
+
+.service-card ul { 
+    list-style: none; 
+    text-align: left; 
+    margin: 20px 0; 
+    color: #555; 
+    font-size: 0.95rem; 
+    flex-grow: 1; 
+}
+.service-card ul li { 
+    margin-bottom: 10px; 
+    position: relative; 
+    padding-left: 25px; 
+}
+.service-card ul li::before { 
+    content: "✓";
+    position: absolute; 
+    left: 0; 
+    color: #28a745; 
+    font-weight: bold; 
+}
+
+.btn-card { 
+    display: inline-block; 
+    background: #f8f9fa; 
+    color: #333; 
+    padding: 12px 20px; 
+    text-decoration: none; 
+    border-radius: 5px; 
+    font-weight: 500; 
+    transition: background 0.2s; 
+    border: 1px solid #ddd; 
+    width: 100%; 
+}
+.service-card.featured .btn-card { 
+    background: #007bff; 
+    color: white; 
+    border: none; 
+}
+.service-card.featured .btn-card:hover { 
+    background: #0056b3; 
+}
+.btn-card:hover { 
+    background: #e2e6ea; 
+}
+
+/* Section Professionnels */
+#pros { 
+    background: #333; 
+    color: white; 
+    padding: 60px 0; 
+    border-radius: 10px; 
+    margin-bottom: 50px; 
+}
+#pros h2 { 
+    color: white; 
+    margin-top: 0; 
+}
+#pros p { 
+    text-align: center; 
+    max-width: 800px; 
+    margin: 0 auto 40px auto; 
+    opacity: 0.9; 
+}
+
+.pros-list-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 30px; 
+    margin-bottom: 40px; 
+    padding: 0 20px; 
+}
+.pros-item {
+     background: rgba(255,255,255,0.05); 
+     padding: 20px; 
+     border-radius: 8px;
+     border-left: 3px solid #007bff;
+ }
+.pros-item h4 {
+     font-size: 1.1rem; 
+     margin-bottom: 8px; 
+     color: #007bff; 
+}
+.pros-item p {
+    text-align: left;
+    font-size: 0.9rem;
+    margin: 0;
+    opacity: 0.8; 
+}
+
+.btn-main { display: block;
+    width: fit-content;
+    margin: auto; 
+    background: #007bff;
+    color: white; 
+    padding: 15px 30px;
+    text-decoration: none; 
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.2s; 
+}
+.btn-main:hover { 
+    background: #0056b3;
+ }
+
+/* Responsive Mobile */
+@media (max-width: 768px) {
+    .page-title h1 { font-size: 2rem; }
+    nav ul { display: none; } /* Cache le menu sur mobile pour simplification */
+    .services-grid { grid-template-columns: 1fr; padding: 0 20px; }
+}
