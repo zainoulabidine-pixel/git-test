@@ -31,6 +31,9 @@ header {
     color: white; 
     padding: 15px 0;
  }
+ nav a:hover, nav a.active { 
+    color: #007bff; 
+}
 header .container { 
     display: flex;
      justify-content: space-between;

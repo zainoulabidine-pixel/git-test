@@ -24,6 +24,9 @@ header{
 span{
     color: #007bff;
 }
+nav a:hover, nav a.active { 
+    color: #007bff; 
+}
 nav a{
     text-decoration: none;
     color: white;
