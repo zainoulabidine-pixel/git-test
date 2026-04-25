@@ -152,4 +152,8 @@ footer{
     .contact-grid {
         grid-template-columns: 1fr;
     }
+    nav ul {display: block;
+        text-align: end;
+        padding-bottom: 50px;
+    }
 }

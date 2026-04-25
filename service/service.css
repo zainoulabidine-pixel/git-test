@@ -266,6 +266,6 @@ footer {
 /* Responsive Mobile */
 @media (max-width: 768px) {
     .page-title h1 { font-size: 2rem; }
-    nav ul { display: none; } /* Cache le menu sur mobile pour simplification */
+    nav ul { display: block; } /* Cache le menu sur mobile pour simplification */
     .services-grid { grid-template-columns: 1fr; padding: 0 20px; }
 }

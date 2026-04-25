@@ -86,3 +86,6 @@ footer{
 td{
     color: white;
 }
+@media (max-width: 768px) {
+    nav ul {display: block;}
+}
